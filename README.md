@@ -1,4 +1,4 @@
-# Copper Courier
+# Super Mario
 
 An original VGA side-scrolling platformer for the EL2003 COAL semester project. The program is a 16-bit DOS COM executable written in NASM. `cpu 8086` checks the instruction set during assembly.
 
